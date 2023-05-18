@@ -1,3 +1,6 @@
+                                           ###  WellGo Privacy and Services protocol
+
+
 Here we describe the privacy practices for our devices, applications, products, and services (the “Services”). You will learn about the data we collect, how we use it, the controls we give you over your information, and the measures we take to keep it safe.
 
  
